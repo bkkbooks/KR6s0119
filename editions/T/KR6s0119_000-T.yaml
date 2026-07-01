@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6s0119/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 日本比丘圓珍入唐求法目錄
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T55/T55n2172.xml
+    old_id: T55n2172
+hash: sha256:8e4938569e41940e23b3363426d5c4931c48adfba1ad340e9b3064ad7b6276f3
