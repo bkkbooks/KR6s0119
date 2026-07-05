@@ -17,9 +17,10 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6s0119_000.yaml, hash: 'sha256:8e4938569e41940e23b3363426d5c4931c48adfba1ad340e9b3064ad7b6276f3'}
-  - {seq: 1, filename: KR6s0119_001.yaml, hash: 'sha256:1be261ae1a7d4bbe3c7a4ca93dafa6f6e49540a450dfa07f510b70a77e1d2707'}
+  - {seq: 1, filename: KR6s0119_001.yaml, hash: 'sha256:1548adb717cb70b950ead1f605fabadfda3e2bf7fa5fa470e5f9c2650288f9e1'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6s0119_001.markers.yaml, hash: 'sha256:410e98964924941508a29d3fef868832b3c4e8665a9b3f1a4b960588887a3a30'}
+  - {seq: 0, role: markers, filename: assets/KR6s0119_000.markers.yaml, hash: 'sha256:8fc8d442cad5483a74c957194c715c8e5ba548f3406ded3d1ec76b2e8c408925'}
+  - {seq: 1, role: markers, filename: assets/KR6s0119_001.markers.yaml, hash: 'sha256:e486091c028df9f3456192f747bf8c3a6c6282a86dfbfa29afb9a2da6e0b470f'}
 table_of_contents:
 - ref:
     seq: 1
@@ -63,9 +64,6 @@ table_of_contents:
   label: 梵來法物等
   type: mulu
   level: 1
-hash: sha256:e3eaee30f5187347e0f2861e54fb81e1db33d4fc0b94ee5a510253048db40c50
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:ff3556bff7c97c170d8abe36d5e8fef7e76ee39c030726ff897fee945fc9a764
 editions:
 - short: T
